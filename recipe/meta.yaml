@@ -1,4 +1,4 @@
-{% set version = "2.8.1" %}
+{% set version = "3.0.0" %}
 
 {% set posix = 'm2-' if win else '' %}
 
@@ -10,7 +10,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/visreg_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/visreg/visreg_{{ version }}.tar.gz
-  sha256: ebf659675e838f11a8af1f3aa573fc7900ffa661df0fa4c147b0db7e6f1da8fa
+  sha256: 48a1aa2c9801afcc6ca7b1b3d7ca013380ab257613552fec434866cf40f94864
 
 build:
   number: 0
