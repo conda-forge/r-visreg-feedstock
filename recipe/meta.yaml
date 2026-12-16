@@ -4,7 +4,7 @@
 
 package:
   name: r-visreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 48a1aa2c9801afcc6ca7b1b3d7ca013380ab257613552fec434866cf40f94864
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
